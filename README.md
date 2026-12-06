@@ -1,5 +1,7 @@
 # better_wait
 
+![Full Banner](banner.png)
+
 A lightweight, non-blocking `millis()` timer and periodic interval wrapper for Arduino and ESP32 projects.
 
 ## Index
